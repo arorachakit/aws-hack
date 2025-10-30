@@ -1,0 +1,6 @@
+# AWS Configuration
+# Replace these with your actual AWS credentials
+
+AWS_ACCESS_KEY_ID = "your-access-key-id-here"
+AWS_SECRET_ACCESS_KEY = "your-secret-access-key-here" 
+AWS_REGION = "us-east-1"
